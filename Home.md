@@ -1,4 +1,6 @@
 # CatLab Computational Chemistry Package Documentation
+
+## Introduction
 Welcome to the CatLab Computational Chemistry Package! The goal of this package is to provide an easy to use and modular framework to develop diatomic quantum mechanical simulations while providing a consistent, clean, and interactive front end and user interface. The purpose of this framework is then twofold, first for development and testing of quantum mechanical methods and computations, and the second for pedagogy. 
 
 ## Development 
@@ -13,5 +15,3 @@ The use of LaTex can further be leveraged in Jupyter Notebooks to walk students 
 
 ## How can I use this library? 
 There are two main ways in which this library can currently be used. The first is to click on this button here: Which will launch the entire library online within a Jupyter Notebook environment for you to interact with. The second option is download the repository onto your personal computer and leverage it from there. I am working on writing local installation process instructions, as well as adding this library to Pip to even further simplify the installation process. 
-
-## Further Reading
