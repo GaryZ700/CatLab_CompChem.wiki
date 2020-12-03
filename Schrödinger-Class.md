@@ -14,9 +14,9 @@ Or
 <ul>
     <li>Instantiation: schrodInstance = schrod(<i>arg1</i>, <i>basis</i>, <i>pes</i>)</li>
     <ul>
-        <li><i>arg1</i>(Optional): Hamiltonian Operator Object</li>
-        <li><i>basis</i>(Optional): Basis Set Object</li>
-        <li><i>PES</i>(Optional): Potential Energy Surface Object</li>
+        <li><i>arg1</i>: Hamiltonian Operator Object (Optional)</li>
+        <li><i>basis</i>: Basis Set Object (Optional)</li>
+        <li><i>PES</i>: Potential Energy Surface Object (Optional)</li>
         <li>Returns a new instance of the schrod class.</li>
         All the parameters for the constructor are optional since not including them will result in an empty schrod object being created. Then, to compute the solution, the solve method can be called with the Hamiltonian and basis set as arguments. If the Hamiltonian and basis set are passed into the constructor, then the solution is computed immediately. In case of either computation through the constructor or the solve method, the potential energy surface argument is optional, if provided the graph of the wavefunction solutions will be imposed over the potential energy surface.
     </ul><br>
