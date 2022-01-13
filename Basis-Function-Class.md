@@ -1,5 +1,5 @@
 # Basis Function
-
+ 
 ## Overview
 
 The basis function class is implemented in the waveFunction.py file, and the class is named basis function. This abstract class provides an interface for programmers to define their own basis functions that integrate cleanly into the package's framework. The abstract class provides a <code>__init__</code> method that is provided with diatomicConstants, and the wavenumber as default parameters.
