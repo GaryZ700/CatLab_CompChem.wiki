@@ -1,6 +1,6 @@
 # Getting Started
 
-## Installing the Library Locally
+## Installing the Library Locally 
 
 In order to use this code library locally, simply download the project from GitHub, and place it into the location of your choice. The only folder required in order to properly use the library is the Comp_Chem_Package folder. The other folders and files are sample notebooks and code that are not needed for leveraging the library's functionality. 
 
