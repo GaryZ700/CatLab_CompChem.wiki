@@ -1,6 +1,6 @@
 # Basis Set
 
-## Overview
+## Overview 
 
 The Schrödinger class is implemented in the basisSet.py file, and the class is named basisSet. The class essentially acts as a container object for an individual basis function object. The class takes in a basis function class along with a size for the basis sets and creates the desired number of copies of the basis function to create the basis set of the desired size. 
 
