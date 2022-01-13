@@ -1,4 +1,4 @@
-# CatLab Computational Chemistry Package Documentation
+# CatLab Computational Chemistry Package Documentation 
 
 ## Introduction
 Welcome to the CatLab Computational Chemistry Package! The goal of this package is to provide an easy to use and modular framework to develop diatomic quantum mechanical simulations while providing a consistent, clean, and interactive front-end user interface. The purpose of this framework is then twofold, first for pedagogy, and the second for development and testing of quantum mechanical methods and computations.
