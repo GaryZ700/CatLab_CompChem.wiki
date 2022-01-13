@@ -6,7 +6,7 @@ The Schrödinger class is implemented in the operators.py file. The operators.py
 <ul>
     <li>Abstract Classs: Operator</li>
     <li>Kinetic Energy: TOperator</li>
-    <li>Potential Energy: VOperator</li>
+    <li>Potential Energy: VOperator</li> 
     <li>Hamiltonian: HOperator</li>
 </ul>
 
