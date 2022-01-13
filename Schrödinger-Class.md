@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Schrödinger class is implemented in the schrodinger.py file, and the class is named schrod. This class takes in the Hamiltonian operator, along with the basis set in order to calculate the wavefunctions of the system. 
+The Schrödinger class is implemented in the schrodinger.py file, and the class is named schrod. This class takes in the Hamiltonian operator, along with the basis set in order to calculate the wavefunctions of the system.  
 
 ## Import
 
